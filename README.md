@@ -4,6 +4,8 @@
 [![GitHub Release](https://img.shields.io/github/v/release/FonderWilliams/DuckBrowser?style=for-the-badge)](https://github.com/FonderWilliams/DuckBrowser/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/FonderWilliams/DuckBrowser/total?style=for-the-badge)](https://github.com/FonderWilliams/DuckBrowser/releases)
 
+DuckBrowser v1.2 is a Windows x64 desktop browser built with .NET 10 and WebView2. It opens DuckDuckGo by default and routes address-bar searches there, with persistent bookmarks, an HTTPS lock indicator, a custom duck icon, refined tabs, and a Chrome-style downloads panel with live progress, cancellation, and quick access to downloaded files.
+
 * **Chrome-Style Dark Download Bubble:** Track live download progress directly from the toolbar with a sleek, rounded dark flyout menu and circular progress indicator.
 * **Cancel Active Downloads (`×`):** Immediately stop unwanted or accidental downloads mid-transfer with one click, plus quick access to open your Downloads folder.
 * **Custom Duck App Icon:** Added a custom yellow duck icon to the window title bar and Windows taskbar.
