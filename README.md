@@ -11,6 +11,6 @@
 1. Download **`DuckBrowser-v1.2-win-x64.zip`** below.
 2. Right-click the ZIP file and select **Extract All...**
 3. Open the extracted folder and double-click **`Bin`**, then open **`DuckBrowser.exe`**
-4.
-5. <img width="1152" height="589" alt="Screenshot 2026-12-14 120825" src="https://github.com/user-attachments/assets/3e49cdda-5b03-422f-911f-2f97c9719b8f" />
+
+<img width="1152" height="589" alt="Screenshot 2026-12-14 120825" src="https://github.com/user-attachments/assets/3e49cdda-5b03-422f-911f-2f97c9719b8f" />
 
