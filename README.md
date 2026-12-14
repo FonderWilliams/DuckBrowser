@@ -1,2 +1,13 @@
-# DuckBrowser Windows 10 - 11
-Project By Fonder - VibeCoded
+## What's New in v1.2
+
+* **Chrome-Style Dark Download Bubble:** Track live download progress directly from the toolbar with a sleek, rounded dark flyout menu and circular progress indicator.
+* **Cancel Active Downloads (`×`):** Immediately stop unwanted or accidental downloads mid-transfer with one click, plus quick access to open your Downloads folder.
+* **Custom Duck App Icon:** Added a custom yellow duck icon to the window title bar and Windows taskbar.
+* **HTTPS Security Indicator & Smart Search:** Added a padlock icon for `https://` websites and automatic search fallback when typing queries into the address bar.
+* **Tab Alignment Polish:** Centered tab titles to align cleanly with site favicons and close buttons.
+
+## How to Run (Windows x64)
+
+1. Download **`DuckBrowser-v1.2-win-x64.zip`** below.
+2. Right-click the ZIP file and select **Extract All...**
+3. Open the extracted folder and double-click **`DuckBrowser.exe`**.
