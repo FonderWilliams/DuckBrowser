@@ -28,6 +28,6 @@ Download **`DuckBrowser-v1.2-win-x64.zip`** from the [latest GitHub release](htt
 
 The executable is located at **`<extracted DuckBrowser folder>\Bin\DuckBrowser.exe`**. The ZIP is available from the repository's [Releases page](https://github.com/FonderWilliams/DuckBrowser/releases).
 
-## Browser screenshot
+## How It looks
 
 <img width="1152" height="589" alt="DuckBrowser screenshot" src="https://github.com/user-attachments/assets/3e49cdda-5b03-422f-911f-2f97c9719b8f" />
