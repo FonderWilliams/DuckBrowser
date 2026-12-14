@@ -1,8 +1,8 @@
 ## What's New in v1.2
 
-[![Download Latest Release](https://shields.io)](https://github.com/FonderWilliams/DuckBrowser/releases/tag/v1.2)
-[![GitHub Release](https://shields.io)](https://github.com)
-[![Total Downloads](https://shields.io)](https://github.com)
+[![Download Latest Release]( https://shields.io )](  https://github.com  )
+[![GitHub Release]( https://shields.io )]( https://github.com )
+[![Total Downloads]( https://shields.io )]( https://github.com )
 
 * **Chrome-Style Dark Download Bubble:** Track live download progress directly from the toolbar with a sleek, rounded dark flyout menu and circular progress indicator.
 * **Cancel Active Downloads (`×`):** Immediately stop unwanted or accidental downloads mid-transfer with one click, plus quick access to open your Downloads folder.
