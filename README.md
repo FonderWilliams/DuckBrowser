@@ -10,4 +10,4 @@
 
 1. Download **`DuckBrowser-v1.2-win-x64.zip`** below.
 2. Right-click the ZIP file and select **Extract All...**
-3. Open the extracted folder and double-click **`DuckBrowser.exe`**.
+3. Open the extracted folder and double-click **`Bin`**, then open **`DuckBrowser.exe`**
