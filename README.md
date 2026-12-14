@@ -4,7 +4,7 @@
 [![GitHub Release](https://img.shields.io/github/v/release/FonderWilliams/DuckBrowser?style=for-the-badge)](https://github.com/FonderWilliams/DuckBrowser/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/FonderWilliams/DuckBrowser/total?style=for-the-badge)](https://github.com/FonderWilliams/DuckBrowser/releases)
 
-DuckBrowser is a Windows x64 desktop browser built with .NET 10 and WebView2. Version 1.2 adds a polished dark interface, DuckDuckGo search, persistent bookmarks, and an improved downloads experience.
+DuckBrowser is a Windows x64 desktop browser built with NET 10. Version 1.2 adds a polished dark interface, DuckDuckGo search, persistent bookmarks, and an improved downloads experience.
 
 ## What's new in v1.2
 
